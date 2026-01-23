@@ -3,10 +3,10 @@ import { Property } from '@/types/property';
 export const mockProperties: Property[] = [
   {
     id: '1',
-    title: 'Luxury Villa in Kigali Heights',
+    title: 'Luxury Villa in Kololo',
     type: 'house',
-    price: 450000,
-    description: 'Stunning 5-bedroom luxury villa with panoramic views of Kigali city. Features a modern open-plan design, infinity pool, and landscaped gardens.',
+    price: 1687500000,
+    description: 'Stunning 5-bedroom luxury villa with panoramic views of Kampala city. Features a modern open-plan design, infinity pool, and landscaped gardens.',
     images: [
       'https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=800',
       'https://images.unsplash.com/photo-1613977257363-707ba9348227?w=800',
@@ -15,9 +15,9 @@ export const mockProperties: Property[] = [
     status: 'available',
     serviceProgress: 'listed',
     location: {
-      city: 'Kigali',
-      area: 'Nyarutarama',
-      coordinates: { lat: -1.9403, lng: 30.0618 },
+      city: 'Kampala',
+      area: 'Kololo',
+      coordinates: { lat: 0.3310, lng: 32.5860 },
     },
     features: {
       bedrooms: 5,
@@ -30,10 +30,10 @@ export const mockProperties: Property[] = [
   },
   {
     id: '2',
-    title: 'Modern Apartment in Kimihurura',
+    title: 'Modern Apartment in Nakasero',
     type: 'apartment',
-    price: 180000,
-    description: 'Contemporary 3-bedroom apartment in the heart of Kimihurura. Features high ceilings, floor-to-ceiling windows, and premium finishes throughout.',
+    price: 675000000,
+    description: 'Contemporary 3-bedroom apartment in the heart of Nakasero. Features high ceilings, floor-to-ceiling windows, and premium finishes throughout.',
     images: [
       'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800',
       'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800',
@@ -42,9 +42,9 @@ export const mockProperties: Property[] = [
     status: 'available',
     serviceProgress: 'listed',
     location: {
-      city: 'Kigali',
-      area: 'Kimihurura',
-      coordinates: { lat: -1.9536, lng: 30.0826 },
+      city: 'Kampala',
+      area: 'Nakasero',
+      coordinates: { lat: 0.3163, lng: 32.5822 },
     },
     features: {
       bedrooms: 3,
@@ -57,9 +57,9 @@ export const mockProperties: Property[] = [
   },
   {
     id: '3',
-    title: 'Prime Land in Masaka',
+    title: 'Prime Land in Entebbe',
     type: 'land',
-    price: 75000,
+    price: 281250000,
     description: 'Prime residential plot perfect for building your dream home. Located in a rapidly developing area with all utilities available.',
     images: [
       'https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=800',
@@ -68,9 +68,9 @@ export const mockProperties: Property[] = [
     status: 'reserved',
     serviceProgress: 'payment_pending',
     location: {
-      city: 'Kigali',
-      area: 'Masaka',
-      coordinates: { lat: -1.9850, lng: 30.1200 },
+      city: 'Entebbe',
+      area: 'Kitoro',
+      coordinates: { lat: 0.0512, lng: 32.4637 },
     },
     features: {
       size: 1.5,
@@ -81,9 +81,9 @@ export const mockProperties: Property[] = [
   },
   {
     id: '4',
-    title: 'Executive Penthouse in Kacyiru',
+    title: 'Executive Penthouse in Bugolobi',
     type: 'apartment',
-    price: 320000,
+    price: 1200000000,
     description: 'Exclusive penthouse offering unmatched luxury living. Features a private rooftop terrace, smart home technology, and 360-degree city views.',
     images: [
       'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800',
@@ -93,9 +93,9 @@ export const mockProperties: Property[] = [
     status: 'available',
     serviceProgress: 'listed',
     location: {
-      city: 'Kigali',
-      area: 'Kacyiru',
-      coordinates: { lat: -1.9450, lng: 30.0750 },
+      city: 'Kampala',
+      area: 'Bugolobi',
+      coordinates: { lat: 0.3180, lng: 32.6100 },
     },
     features: {
       bedrooms: 4,
@@ -108,9 +108,9 @@ export const mockProperties: Property[] = [
   },
   {
     id: '5',
-    title: 'Family Home in Gisozi',
+    title: 'Family Home in Muyenga',
     type: 'house',
-    price: 285000,
+    price: 1068750000,
     description: 'Beautiful family home in a quiet neighborhood. Features a spacious garden, modern kitchen, and ample parking space.',
     images: [
       'https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=800',
@@ -119,9 +119,9 @@ export const mockProperties: Property[] = [
     status: 'sold',
     serviceProgress: 'sold',
     location: {
-      city: 'Kigali',
-      area: 'Gisozi',
-      coordinates: { lat: -1.9320, lng: 30.0650 },
+      city: 'Kampala',
+      area: 'Muyenga',
+      coordinates: { lat: 0.2950, lng: 32.6020 },
     },
     features: {
       bedrooms: 4,
@@ -134,9 +134,9 @@ export const mockProperties: Property[] = [
   },
   {
     id: '6',
-    title: 'Commercial Land in Nyamirambo',
+    title: 'Commercial Land in Ntinda',
     type: 'land',
-    price: 150000,
+    price: 562500000,
     description: 'Strategic commercial plot ideal for business development. High traffic area with excellent visibility and accessibility.',
     images: [
       'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800',
@@ -144,9 +144,9 @@ export const mockProperties: Property[] = [
     status: 'available',
     serviceProgress: 'listed',
     location: {
-      city: 'Kigali',
-      area: 'Nyamirambo',
-      coordinates: { lat: -1.9700, lng: 30.0400 },
+      city: 'Kampala',
+      area: 'Ntinda',
+      coordinates: { lat: 0.3540, lng: 32.6180 },
     },
     features: {
       size: 2,

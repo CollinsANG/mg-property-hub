@@ -18,17 +18,17 @@ const contactInfo = [
   {
     icon: MapPin,
     title: 'Visit Us',
-    details: ['KG 123 St, Kigali Heights', 'Kigali, Rwanda'],
+    details: ['Plot 45, Kampala Road', 'Kampala, Uganda'],
   },
   {
     icon: Phone,
     title: 'Call Us',
-    details: ['+250 788 123 456', '+250 722 987 654'],
+    details: ['+256 700 123 456', '+256 772 987 654'],
   },
   {
     icon: Mail,
     title: 'Email Us',
-    details: ['info@mgrealestate.rw', 'sales@mgrealestate.rw'],
+    details: ['info@mgrealestate.ug', 'sales@mgrealestate.ug'],
   },
   {
     icon: Clock,
@@ -166,7 +166,7 @@ export default function Contact() {
                         type="tel"
                         value={formData.phone}
                         onChange={handleChange}
-                        placeholder="+250 788 123 456"
+                        placeholder="+256 700 123 456"
                         className="h-12"
                       />
                     </div>
@@ -231,7 +231,7 @@ export default function Contact() {
               Our Location
             </h2>
             <p className="text-muted-foreground">
-              Visit our office in the heart of Kigali
+              Visit our office in the heart of Kampala
             </p>
           </div>
 
@@ -239,11 +239,11 @@ export default function Contact() {
             <div className="text-center p-8">
               <MapPin className="w-16 h-16 text-gold mx-auto mb-4" />
               <h3 className="font-display text-xl font-semibold text-card-foreground mb-2">
-                Kigali Heights, Rwanda
+                Kampala Road, Uganda
               </h3>
               <p className="text-muted-foreground max-w-md">
-                Our main office is located in Kigali Heights, one of the most prestigious 
-                business locations in Rwanda. Easy access and ample parking available.
+                Our main office is located on Kampala Road, one of the most prestigious 
+                business locations in Uganda. Easy access and ample parking available.
               </p>
             </div>
           </div>

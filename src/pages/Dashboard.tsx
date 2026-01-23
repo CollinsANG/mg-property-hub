@@ -32,26 +32,26 @@ const mockUserData = {
   properties: [
     {
       id: '1',
-      title: 'Luxury Villa in Kigali Heights',
+      title: 'Luxury Villa in Kololo',
       status: 'fully_paid',
       paymentDate: '2024-01-15',
-      amount: 450000,
+      amount: 1687500000,
       image: 'https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=400',
       hasLocation: true,
     },
     {
       id: '2',
-      title: 'Modern Apartment in Kimihurura',
+      title: 'Modern Apartment in Nakasero',
       status: 'payment_pending',
-      paidAmount: 90000,
-      totalAmount: 180000,
+      paidAmount: 337500000,
+      totalAmount: 675000000,
       image: 'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=400',
       hasLocation: false,
     },
   ],
   transactions: [
-    { id: '1', property: 'Luxury Villa in Kigali Heights', amount: 450000, date: '2024-01-15', method: 'visa', status: 'completed' },
-    { id: '2', property: 'Modern Apartment in Kimihurura', amount: 90000, date: '2024-01-20', method: 'mtn', status: 'completed' },
+    { id: '1', property: 'Luxury Villa in Kololo', amount: 1687500000, date: '2024-01-15', method: 'visa', status: 'completed' },
+    { id: '2', property: 'Modern Apartment in Nakasero', amount: 337500000, date: '2024-01-20', method: 'mtn', status: 'completed' },
   ],
 };
 
@@ -59,9 +59,9 @@ export default function Dashboard() {
   const [activeTab, setActiveTab] = useState('overview');
 
   const formatPrice = (price: number) => {
-    return new Intl.NumberFormat('en-US', {
+    return new Intl.NumberFormat('en-UG', {
       style: 'currency',
-      currency: 'USD',
+      currency: 'UGX',
       minimumFractionDigits: 0,
       maximumFractionDigits: 0,
     }).format(price);

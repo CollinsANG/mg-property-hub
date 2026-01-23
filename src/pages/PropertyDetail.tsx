@@ -56,9 +56,9 @@ export default function PropertyDetail() {
   }
 
   const formatPrice = (price: number) => {
-    return new Intl.NumberFormat('en-US', {
+    return new Intl.NumberFormat('en-UG', {
       style: 'currency',
-      currency: 'USD',
+      currency: 'UGX',
       minimumFractionDigits: 0,
       maximumFractionDigits: 0,
     }).format(price);
@@ -320,18 +320,18 @@ export default function PropertyDetail() {
                 </div>
                 <div className="space-y-3">
                   <a 
-                    href="tel:+250788123456" 
+                    href="tel:+256700123456" 
                     className="flex items-center gap-3 text-muted-foreground hover:text-foreground transition-colors"
                   >
                     <Phone className="w-4 h-4" />
-                    <span>+250 788 123 456</span>
+                    <span>+256 700 123 456</span>
                   </a>
                   <a 
-                    href="mailto:info@mgrealestate.rw" 
+                    href="mailto:info@mgrealestate.ug" 
                     className="flex items-center gap-3 text-muted-foreground hover:text-foreground transition-colors"
                   >
                     <Mail className="w-4 h-4" />
-                    <span>info@mgrealestate.rw</span>
+                    <span>info@mgrealestate.ug</span>
                   </a>
                 </div>
               </div>

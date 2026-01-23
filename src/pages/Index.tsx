@@ -30,7 +30,7 @@ const features = [
   {
     icon: MapPin,
     title: 'Prime Locations',
-    description: 'Access exclusive properties in the most desirable neighborhoods across Rwanda.',
+    description: 'Access exclusive properties in the most desirable neighborhoods across Uganda.',
   },
   {
     icon: Users,
@@ -83,12 +83,12 @@ export default function Index() {
             <div className="text-primary-foreground animate-slide-up">
               <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-gold/20 text-gold mb-6">
                 <Star className="w-4 h-4" />
-                <span className="text-sm font-medium">Rwanda's Premier Real Estate</span>
+                <span className="text-sm font-medium">Uganda's Premier Real Estate</span>
               </div>
               
               <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight mb-6">
                 Find Your Perfect
-                <span className="block text-gold mt-2">Property in Rwanda</span>
+                <span className="block text-gold mt-2">Property in Uganda</span>
               </h1>
               
               <p className="text-lg text-primary-foreground/80 mb-8 max-w-lg">
