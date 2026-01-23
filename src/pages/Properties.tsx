@@ -42,7 +42,7 @@ export default function Properties() {
             </h1>
             <p className="text-lg text-primary-foreground/80">
               Discover your perfect property from our curated collection of premium land, 
-              houses, and apartments across Rwanda.
+              houses, and apartments across Uganda.
             </p>
           </div>
         </div>

@@ -66,9 +66,9 @@ export default function AdminDashboard() {
   const [searchQuery, setSearchQuery] = useState('');
 
   const formatPrice = (price: number) => {
-    return new Intl.NumberFormat('en-US', {
+    return new Intl.NumberFormat('en-UG', {
       style: 'currency',
-      currency: 'USD',
+      currency: 'UGX',
       minimumFractionDigits: 0,
       maximumFractionDigits: 0,
     }).format(price);
@@ -78,7 +78,7 @@ export default function AdminDashboard() {
     { label: 'Total Properties', value: mockProperties.length, icon: Building, color: 'gold' },
     { label: 'Available', value: mockProperties.filter(p => p.status === 'available').length, icon: MapPin, color: 'success' },
     { label: 'Reserved', value: mockProperties.filter(p => p.status === 'reserved').length, icon: TrendingUp, color: 'warning' },
-    { label: 'Total Revenue', value: '$1.2M', icon: DollarSign, color: 'gold' },
+    { label: 'Total Revenue', value: 'UGX 4.5B', icon: DollarSign, color: 'gold' },
   ];
 
   const filteredProperties = mockProperties.filter(

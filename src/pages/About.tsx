@@ -69,7 +69,7 @@ export default function About() {
               About MG Real Estate
             </h1>
             <p className="text-lg text-primary-foreground/80">
-              Rwanda's premier real estate company, dedicated to helping you find 
+              Uganda's premier real estate company, dedicated to helping you find 
               your perfect property since 2009.
             </p>
           </div>
@@ -86,14 +86,14 @@ export default function About() {
               </h2>
               <p className="text-muted-foreground mb-4">
                 Founded in 2009, MG Real Estate began with a simple mission: to make 
-                property ownership accessible and transparent for every Rwandan. What 
+                property ownership accessible and transparent for every Ugandan. What 
                 started as a small family business has grown into one of the country's 
                 most trusted real estate companies.
               </p>
               <p className="text-muted-foreground mb-6">
                 Over the years, we've helped thousands of families find their dream 
                 homes, assisted investors in building profitable portfolios, and 
-                contributed to Rwanda's remarkable urban development. Our success is 
+                contributed to Uganda's remarkable urban development. Our success is 
                 built on trust, integrity, and an unwavering commitment to our clients.
               </p>
               <div className="grid grid-cols-3 gap-6">

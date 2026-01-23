@@ -7,7 +7,7 @@ export function Footer() {
       <div className="container mx-auto px-4 py-16">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
           {/* Brand */}
-          <div>
+<div>
             <Link to="/" className="flex items-center gap-3 mb-6">
               <div className="w-12 h-12 rounded-xl bg-gradient-gold flex items-center justify-center shadow-gold">
                 <span className="text-navy-dark font-display font-bold text-xl">MG</span>
@@ -15,7 +15,7 @@ export function Footer() {
               <span className="font-display text-xl font-semibold">MG Real Estate</span>
             </Link>
             <p className="text-primary-foreground/70 mb-6">
-              Your trusted partner in finding the perfect property. We offer premium land, houses, and apartments across Rwanda.
+              Your trusted partner in finding the perfect property. We offer premium land, houses, and apartments across Uganda.
             </p>
             <div className="flex gap-4">
               <a href="#" className="w-10 h-10 rounded-full bg-navy-light hover:bg-gold hover:text-navy-dark flex items-center justify-center transition-all duration-300">
@@ -67,15 +67,15 @@ export function Footer() {
             <ul className="space-y-4">
               <li className="flex items-start gap-3">
                 <MapPin className="w-5 h-5 text-gold mt-0.5" />
-                <span className="text-primary-foreground/70">KG 123 St, Kigali Heights, Rwanda</span>
+                <span className="text-primary-foreground/70">Plot 45, Kampala Road, Kampala, Uganda</span>
               </li>
               <li className="flex items-center gap-3">
                 <Phone className="w-5 h-5 text-gold" />
-                <span className="text-primary-foreground/70">+250 788 123 456</span>
+                <span className="text-primary-foreground/70">+256 700 123 456</span>
               </li>
               <li className="flex items-center gap-3">
                 <Mail className="w-5 h-5 text-gold" />
-                <span className="text-primary-foreground/70">info@mgrealestate.rw</span>
+                <span className="text-primary-foreground/70">info@mgrealestate.ug</span>
               </li>
             </ul>
           </div>

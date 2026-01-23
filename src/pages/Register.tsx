@@ -159,7 +159,7 @@ export default function Register() {
                 type="tel"
                 value={formData.phone}
                 onChange={handleChange}
-                placeholder="+250 788 123 456"
+                placeholder="+256 700 123 456"
                 required
                 className="h-12"
               />
